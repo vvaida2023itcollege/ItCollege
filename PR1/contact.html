@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти та підписка — Мандрівні нотатки</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+    <header id="site-header">
+        <h1>Напишіть нам <span role="img" aria-label="лист">✉️</span></h1>
+        <p>Маєте ідею для спільної подорожі, хочете поділитися враженнями або просто привітатися? Ми читаємо кожне повідомлення.</p>
+    </header>
+
+    <nav id="main-nav" aria-label="Головна навігація">
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="chernivtsi.html">Чернівці</a></li>
+            <li><a href="uzhhorod.html">Ужгород</a></li>
+            <li><a href="kamianets-podilskyi.html">Кам'янець-Подільський</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="contact.html" class="active" aria-current="page">Контакти та підписка</a></li>
+        </ul>
+    </nav>
+
+    <main id="forms-container">
+
+        <!-- Розділ: зворотний зв'язок -->
+        <section class="form-section">
+            <h2>Написати листа</h2>
+            <form action="#" method="post" class="custom-form">
+
+                <div class="form-group">
+                    <label for="username">Ваше ім'я:</label>
+                    <input type="text" id="username" name="username" placeholder="Марія Коваль" autocomplete="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="useremail">Електронна пошта:</label>
+                    <input type="email" id="useremail" name="useremail" placeholder="maria@example.com" autocomplete="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Тема:</label>
+                    <input type="text" id="subject" name="subject" placeholder="Ідея для мандрівки" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Повідомлення:</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Розкажіть, що вас цікавить..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Надіслати листа</button>
+            </form>
+        </section>
+
+        <!-- Розділ: підписка на новини -->
+        <section class="form-section">
+            <h2>Нові історії на пошту <span role="img" aria-label="дзвіночок">🔔</span></h2>
+            <p>Раз на два тижні — один лист із новими містами, фотографіями та маленькими відкриттями.</p>
+            <form action="#" method="post" class="custom-form">
+
+                <div class="form-group">
+                    <label for="newsletter-email">Ваш email:</label>
+                    <input type="email" id="newsletter-email" name="newsletter-email" placeholder="you@example.com" autocomplete="email" required>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="consent" name="consent" required>
+                    <label for="consent">Погоджуюся отримувати листи про нові мандрівки раз на два тижні.</label>
+                </div>
+
+                <button type="submit" class="btn-submit">Підписатися</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer id="site-footer">
+        <div id="footer-content">
+            <div id="footer-links">
+                <h4>Інформація</h4>
+                <ul>
+                    <li><a href="#">Про блог</a></li>
+                    <li><a href="#">Політика конфіденційності</a></li>
+                    <li><a href="#">Умови використання</a></li>
+                </ul>
+            </div>
+
+            <div id="footer-socials">
+                <h4>Ми в соцмережах</h4>
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Telegram</a>
+            </div>
+
+            <div id="footer-contact">
+                <h4>Контакти</h4>
+                <p>Email: <a href="mailto:hello@mandrivni-notatky.com">hello@mandrivni-notatky.com</a></p>
+                <p>Відповідаємо протягом 2–3 днів.</p>
+            </div>
+        </div>
+        <div id="footer-copyright">
+            <p>&copy; 2026 Мандрівні нотатки. Усі права захищено.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
